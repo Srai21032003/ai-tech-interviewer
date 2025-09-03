@@ -1,0 +1,7 @@
+{
+  "name": "AI Tech Interviewer",
+  "description": "An AI-powered mock interview platform. Upload a job description and practice your interview skills with a smart, conversational AI that tailors questions to the specific role.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
